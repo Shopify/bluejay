@@ -75,7 +75,7 @@ name = "bluejay-core"
 version = "0.6.0"
 dependencies = [
  "enum-as-inner",
- "itertools 0.15.0",
+ "itertools 0.16.0",
  "serde_json",
  "strum",
 ]
@@ -100,7 +100,7 @@ dependencies = [
  "criterion 0.7.0",
  "enum-as-inner",
  "insta",
- "itertools 0.15.0",
+ "itertools 0.16.0",
  "logos",
  "self_cell",
  "serde",
@@ -146,7 +146,7 @@ dependencies = [
  "bluejay-parser",
  "bluejay-validator",
  "convert_case",
- "itertools 0.15.0",
+ "itertools 0.16.0",
  "proc-macro2",
  "quote",
  "syn 3.0.10",
@@ -171,7 +171,7 @@ dependencies = [
  "bluejay-parser",
  "criterion 0.7.0",
  "insta",
- "itertools 0.15.0",
+ "itertools 0.16.0",
  "once_cell",
  "seq-macro",
  "serde_json",
@@ -622,9 +622,9 @@ dependencies = [
 
 [[package]]
 name = "itertools"
-version = "0.15.0"
+version = "0.16.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8b4baf93f58d4425749ca49a51c50ebab072c5df6994d08fed93541c331481dc"
+checksum = "de7aab33a5f321dcd218eee5771b2b5fab21fcc09c39b40b7e2adb8fd882bfe8"
 dependencies = [
  "either",
 ]
